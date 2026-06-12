@@ -1,0 +1,225 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Devaprasad – mechanical engineer & web developer form and links">
+  <title>Contact | Devaprasad</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, 'Segoe UI', sans-serif;
+      background: linear-gradient(145deg, #f8fafc 0%, #ffffff 100%);
+      color: #0f172a;
+    }
+    .skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #075985;
+      color: white;
+      padding: 0.5rem 1rem;
+    }
+    .skip-link:focus { top: 0; }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      z-index: 50;
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo a {
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: #1f4870;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #2d3a48;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+    }
+    .nav-links a:hover, .nav-links a:focus {
+      color: #e67e22;
+      border-bottom-color: #e67e22;
+    }
+    .active {
+      color: #e67e22 !important;
+      border-bottom-color: #e67e22 !important;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+    .form-container {
+      flex: 2;
+      background: white;
+      padding: 1.8rem;
+      border-radius: 28px;
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+    }
+    .info-container {
+      flex: 1;
+      background: #f1f5f9;
+      padding: 1.8rem;
+      border-radius: 28px;
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.7rem;
+      border-radius: 12px;
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      transition: 0.2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #e67e22;
+      border-color: transparent;
+    }
+    .radio-group {
+      display: flex;
+      gap: 1rem;
+      margin-top: 0.3rem;
+      flex-wrap: wrap;
+    }
+    .radio-group label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-weight: normal;
+    }
+    .form-buttons {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    button {
+      background: #e67e22;
+      color: white;
+      border: none;
+      padding: 0.6rem 1.5rem;
+      border-radius: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button:hover, button:focus {
+      background: #b8601a;
+      outline: 2px solid #f3b664;
+    }
+    .reset-btn {
+      background: #64748b;
+    }
+    .reset-btn:hover {
+      background: #475569;
+    }
+    .contact-links p {
+      margin: 1rem 0;
+    }
+    .contact-links a {
+      color: #e67e22;
+      text-decoration: none;
+    }
+    footer {
+      background: #0f172a;
+      text-align: center;
+      color: #94a3b8;
+      padding: 1.3rem;
+      margin-top: 2.5rem;
+    }
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #e67e22;
+      padding: 0.6rem 1rem;
+      border-radius: 40px;
+      color: white;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .nav-container { flex-direction: column; gap: 0.7rem; }
+      .nav-links { gap: 1rem; justify-content: center; }
+      .contact-flex { flex-direction: column; }
+      .form-buttons { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="sticky-nav">
+    <div class="nav-container">
+      <div class="logo"><a href="index.html">Devaprasad.dev</a></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <h1>📬 Let's Connect</h1>
+    <p>Have a project in mind? Fill out the form or reach out directly.</p>
+
+    <div class="contact-flex">
+      <div class="form-container">
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="Devaprasad">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="hello@example.com">
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm interested in</label>
+            <select id="interest" name="interest">
+              <option>Web Development</option>
+              <option>Mechanical Design</
